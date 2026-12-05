@@ -85,6 +85,8 @@ Tested with Python 3.10+, PyTorch 2.x, OpenCV 4.x.
 
 ## Data
 
+GenVideo can be downloaded from [DeMamba](https://github.com/chenhaoxing/DeMamba), and is preprocessed (frame extraction and CSV manifests) following [D3](https://github.com/Zig-HS/D3). For AI-Artist, see the [project page](https://shangwei5.github.io/TSC-Net/).
+
 Videos are decoded to numbered JPEG frames in one directory per video. Each split is described by a CSV manifest in the GenVideo format:
 
 ```
@@ -159,6 +161,7 @@ python tools/complexity.py --gpu 0
   year      = {2026}
 }
 ```
+
 ## Acknowledgement
 
 This code was reimplemented with the help of [Claude](https://claude.ai) (Anthropic).
