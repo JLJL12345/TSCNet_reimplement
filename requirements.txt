@@ -1,0 +1,8 @@
+torch>=2.0
+numpy
+opencv-python
+pandas
+scikit-learn
+# optional, for tools/complexity.py
+thop
+fvcore

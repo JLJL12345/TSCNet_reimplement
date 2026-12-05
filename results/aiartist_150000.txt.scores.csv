@@ -1,0 +1,499 @@
+video,subset,label,score
+real_MSRVTT/msrvtt_1124,real,0,0.000012
+real_MSRVTT/msrvtt_8187,real,0,0.000031
+real_MSRVTT/msrvtt_1759,real,0,0.000014
+real_MSRVTT/msrvtt_3804,real,0,0.000011
+real_MSRVTT/msrvtt_5954,real,0,0.000006
+real_MSRVTT/msrvtt_7341,real,0,0.460494
+real_MSRVTT/msrvtt_246,real,0,0.000007
+real_MSRVTT/msrvtt_6638,real,0,0.000007
+real_MSRVTT/msrvtt_1181,real,0,0.000008
+real_MSRVTT/msrvtt_2624,real,0,0.000025
+real_MSRVTT/msrvtt_3903,real,0,0.000007
+real_MSRVTT/msrvtt_5635,real,0,0.000012
+real_MSRVTT/msrvtt_3685,real,0,0.000013
+real_MSRVTT/msrvtt_4703,real,0,0.000018
+real_MSRVTT/msrvtt_4039,real,0,0.000018
+real_MSRVTT/msrvtt_8733,real,0,0.000007
+real_MSRVTT/msrvtt_6590,real,0,0.003934
+real_MSRVTT/msrvtt_7417,real,0,0.000008
+real_MSRVTT/msrvtt_7345,real,0,0.000050
+real_MSRVTT/msrvtt_2188,real,0,0.000013
+real_MSRVTT/msrvtt_3594,real,0,0.000011
+real_MSRVTT/msrvtt_2405,real,0,0.000007
+real_MSRVTT/msrvtt_6655,real,0,0.000057
+real_MSRVTT/msrvtt_7563,real,0,0.000023
+real_MSRVTT/msrvtt_3166,real,0,0.000010
+real_MSRVTT/msrvtt_1201,real,0,0.000007
+real_MSRVTT/msrvtt_654,real,0,0.000074
+real_MSRVTT/msrvtt_6565,real,0,0.000010
+real_MSRVTT/msrvtt_3389,real,0,0.000006
+real_MSRVTT/msrvtt_3734,real,0,0.005840
+real_MSRVTT/msrvtt_2701,real,0,0.000081
+real_MSRVTT/msrvtt_538,real,0,0.000033
+real_MSRVTT/msrvtt_8803,real,0,0.125772
+real_MSRVTT/msrvtt_9118,real,0,0.000006
+real_MSRVTT/msrvtt_5049,real,0,0.002568
+real_MSRVTT/msrvtt_8037,real,0,0.000026
+real_MSRVTT/msrvtt_2252,real,0,0.000008
+real_MSRVTT/msrvtt_6472,real,0,0.000024
+real_MSRVTT/msrvtt_9175,real,0,0.000046
+real_MSRVTT/msrvtt_1499,real,0,0.000009
+real_MSRVTT/msrvtt_1526,real,0,0.000040
+real_MSRVTT/msrvtt_2528,real,0,0.000010
+real_MSRVTT/msrvtt_2775,real,0,0.000011
+real_MSRVTT/msrvtt_3443,real,0,0.000022
+real_MSRVTT/msrvtt_5817,real,0,0.000022
+real_MSRVTT/msrvtt_94,real,0,0.000035
+real_MSRVTT/msrvtt_9467,real,0,0.000012
+real_MSRVTT/msrvtt_175,real,0,0.001064
+real_MSRVTT/msrvtt_2307,real,0,0.000011
+real_MSRVTT/msrvtt_6043,real,0,0.000061
+real_MSRVTT/msrvtt_6686,real,0,0.000020
+real_MSRVTT/msrvtt_1433,real,0,0.000028
+real_MSRVTT/msrvtt_6654,real,0,0.000010
+real_MSRVTT/msrvtt_8632,real,0,0.000023
+real_MSRVTT/msrvtt_7952,real,0,0.000010
+real_MSRVTT/msrvtt_557,real,0,0.000009
+real_MSRVTT/msrvtt_3395,real,0,0.000049
+real_MSRVTT/msrvtt_8344,real,0,0.000007
+real_MSRVTT/msrvtt_4046,real,0,0.000011
+real_MSRVTT/msrvtt_2123,real,0,0.000066
+real_MSRVTT/msrvtt_7114,real,0,0.000114
+real_MSRVTT/msrvtt_7776,real,0,0.000065
+real_MSRVTT/msrvtt_6936,real,0,0.000006
+real_MSRVTT/msrvtt_4609,real,0,0.000075
+real_MSRVTT/msrvtt_8237,real,0,0.001195
+real_MSRVTT/msrvtt_3254,real,0,0.000052
+real_MSRVTT/msrvtt_1371,real,0,0.000021
+real_MSRVTT/msrvtt_1016,real,0,0.000258
+real_MSRVTT/msrvtt_3184,real,0,0.000007
+real_MSRVTT/msrvtt_1078,real,0,0.000016
+real_MSRVTT/msrvtt_8208,real,0,0.000012
+real_MSRVTT/msrvtt_2675,real,0,0.082737
+real_MSRVTT/msrvtt_7097,real,0,0.001684
+real_MSRVTT/msrvtt_5970,real,0,0.000008
+real_MSRVTT/msrvtt_1422,real,0,0.000242
+real_MSRVTT/msrvtt_4464,real,0,0.001212
+real_MSRVTT/msrvtt_7558,real,0,0.000011
+real_MSRVTT/msrvtt_8998,real,0,0.000040
+real_MSRVTT/msrvtt_9910,real,0,0.000029
+real_MSRVTT/msrvtt_9646,real,0,0.000013
+real_MSRVTT/msrvtt_2479,real,0,0.000008
+real_MSRVTT/msrvtt_8419,real,0,0.000005
+real_MSRVTT/msrvtt_842,real,0,0.000019
+real_MSRVTT/msrvtt_4750,real,0,0.000015
+real_MSRVTT/msrvtt_1048,real,0,0.000019
+real_MSRVTT/msrvtt_2793,real,0,0.000016
+real_MSRVTT/msrvtt_5057,real,0,0.000005
+real_MSRVTT/msrvtt_524,real,0,0.000006
+real_MSRVTT/msrvtt_9244,real,0,0.000007
+real_MSRVTT/msrvtt_6117,real,0,0.000011
+real_MSRVTT/msrvtt_167,real,0,0.000008
+real_MSRVTT/msrvtt_6128,real,0,0.000007
+real_MSRVTT/msrvtt_5895,real,0,0.000005
+real_MSRVTT/msrvtt_6347,real,0,0.000012
+real_MSRVTT/msrvtt_2924,real,0,0.000009
+real_MSRVTT/msrvtt_2606,real,0,0.000028
+real_MSRVTT/msrvtt_2021,real,0,0.000005
+real_MSRVTT/msrvtt_3472,real,0,0.000007
+real_MSRVTT/msrvtt_9241,real,0,0.000006
+real_MSRVTT/msrvtt_2366,real,0,0.008743
+real_MSRVTT/msrvtt_3834,real,0,0.005730
+real_MSRVTT/msrvtt_1367,real,0,0.000006
+real_MSRVTT/msrvtt_9221,real,0,0.000017
+real_MSRVTT/msrvtt_6011,real,0,0.000695
+real_MSRVTT/msrvtt_3417,real,0,0.000009
+real_MSRVTT/msrvtt_9040,real,0,0.002099
+real_MSRVTT/msrvtt_135,real,0,0.000048
+real_MSRVTT/msrvtt_4768,real,0,0.000308
+real_MSRVTT/msrvtt_5540,real,0,0.000019
+real_MSRVTT/msrvtt_18,real,0,0.000011
+real_MSRVTT/msrvtt_9292,real,0,0.000015
+real_MSRVTT/msrvtt_9450,real,0,0.000038
+real_MSRVTT/msrvtt_5554,real,0,0.000202
+real_MSRVTT/msrvtt_6765,real,0,0.000006
+real_MSRVTT/msrvtt_1498,real,0,0.000006
+real_MSRVTT/msrvtt_3113,real,0,0.000011
+real_MSRVTT/msrvtt_6447,real,0,0.000006
+real_MSRVTT/msrvtt_6224,real,0,0.000038
+real_MSRVTT/msrvtt_8061,real,0,0.000008
+real_MSRVTT/msrvtt_3659,real,0,0.000010
+seedance2.0/SaveTwitter.Net_5PlsRsxOb4_oBEyu_(720p)-00.00.03.000-00.00.04.480-seg2,seedance2.0,1,0.972420
+seedance2.0/SaveTwitter.Net_5PlsRsxOb4_oBEyu_(720p)-00.00.09.000-00.00.10.297-seg4,seedance2.0,1,0.979492
+seedance2.0/SaveTwitter.Net_hreVyLydbyIcjoZM_(1280p)-00.00.00.000-00.00.01.251,seedance2.0,1,0.084176
+seedance2.0/SaveTwitter.Net_UADORU3uZM3LD6yV_(1280p)-00.00.00.000-00.00.03.000-seg1,seedance2.0,1,0.000033
+seedance2.0/SaveTwitter.Net_txKkbksb2mYYZSya_(1260p)-00.00.00.000-00.00.02.074-seg1,seedance2.0,1,0.830666
+seedance2.0/SaveTwitter.Net_VVJzPst8bWKgL63t_(864p)-00.00.09.017-00.00.12.017-seg4,seedance2.0,1,0.000047
+seedance2.0/SaveTwitter.Net_FfyLMQXU4dedYb0Q_(864p)-00.00.00.000-00.00.03.000-seg1,seedance2.0,1,0.003364
+seedance2.0/SaveTwitter.Net_-Ti0GbQgQine4dqK_(864p)-00.00.00.000-00.00.01.439-seg1,seedance2.0,1,0.042053
+seedance2.0/SaveTwitter.Net_5EHHMLHfYXPTzZxP_(720p)-00.00.00.000-00.00.03.000-seg1,seedance2.0,1,0.993970
+seedance2.0/SaveTwitter.Net_v0x8cjAfDfQ8wRtx_(720p)-00.00.00.000-00.00.01.737-seg1,seedance2.0,1,0.907486
+seedance2.0/SaveTwitter.Net_-Ti0GbQgQine4dqK_(864p)-00.00.03.000-00.00.06.000-seg2,seedance2.0,1,0.996663
+seedance2.0/SaveTwitter.Net_5EHHMLHfYXPTzZxP_(720p)-00.00.06.000-00.00.09.000-seg3,seedance2.0,1,0.779408
+seedance2.0/SaveTwitter.Net_lFnRtccix1nyF9_H_(1280p)-00.00.00.000-00.00.03.000,seedance2.0,1,0.004068
+seedance2.0/549335816-76ffff91-3b2b-47c4-953c-f9ff75834fe7-00.00.06.200-00.00.07.233-seg2-00.00.00.000-00.00.00.828,seedance2.0,1,0.047666
+seedance2.0/SaveTwitter.Net_v0x8cjAfDfQ8wRtx_(720p)-00.00.03.000-00.00.04.090-seg2,seedance2.0,1,0.196338
+seedance2.0/549335774-1ab84150-de21-4d8b-bf26-340676b4f066-00.00.00.000-00.00.02.733-seg1-00.00.00.000-00.00.02.115,seedance2.0,1,0.957466
+seedance2.0/SaveTwitter.Net_hrIqz3RNhkph4-wF_(720p)_1,seedance2.0,1,0.000056
+seedance2.0/}-00.00.02.775-00.00.05.460-seg2,seedance2.0,1,0.079379
+seedance2.0/SaveTwitter.Net_xd-JiJlfkh79JMKJ_(1280p)-00.00.12.050-00.00.15.067-seg5,seedance2.0,1,0.284660
+seedance2.0/SaveTwitter.Net_txKkbksb2mYYZSya_(1260p)-00.00.06.017-00.00.09.017-seg3,seedance2.0,1,0.937737
+seedance2.0/SaveTwitter.Net_-Ti0GbQgQine4dqK_(864p)-00.00.09.017-00.00.12.017-seg4,seedance2.0,1,0.995000
+seedance2.0/SaveTwitter.Net_FfyLMQXU4dedYb0Q_(864p)-00.00.03.000-00.00.06.000-seg2,seedance2.0,1,0.990191
+seedance2.0/SaveTwitter.Net_-Gd750IHZwrH_WS9_(1280p)-00.00.06.000-00.00.10.532-seg2,seedance2.0,1,0.969444
+seedance2.0/549335438-74c700e7-9371-4c1c-becf-ca3f9aadb357-00.00.00.000-00.00.04.167-seg1,seedance2.0,1,0.668112
+seedance2.0/SaveTwitter.Net_v0x8cjAfDfQ8wRtx_(720p)-00.00.09.017-00.00.12.017-seg4,seedance2.0,1,0.000173
+seedance2.0/SaveTwitter.Net_OghUNnRvzN9NgeBR_(1280p)-00.00.00.000-00.00.03.017-seg1,seedance2.0,1,0.000574
+seedance2.0/}-00.00.00.000-00.00.02.299-seg1,seedance2.0,1,0.062065
+seedance2.0/549335816-76ffff91-3b2b-47c4-953c-f9ff75834fe7-00.00.07.233-00.00.10.033-seg3-00.00.00.000-00.00.02.530,seedance2.0,1,0.218613
+seedance2.0/SaveTwitter.Net_IYbQBbh4YLe6AL7K_(864p)-00.00.00.000-00.00.03.000-seg1,seedance2.0,1,0.646261
+seedance2.0/SaveTwitter.Net__3PAzRilzECEi1js_(1280p)-00.00.03.000-00.00.05.150-seg2,seedance2.0,1,0.992400
+seedance2.0/SaveTwitter.Net__3PAzRilzECEi1js_(1280p)-00.00.06.017-00.00.06.936-seg3,seedance2.0,1,0.983367
+seedance2.0/549335816-76ffff91-3b2b-47c4-953c-f9ff75834fe7-00.00.10.033-00.00.15.116-seg4-00.00.00.000-00.00.01.748,seedance2.0,1,0.984354
+seedance2.0/SaveTwitter.Net_-shY7zvhlNxFcZR9_(864p)-00.00.03.017-00.00.03.934-seg2-00.00.00.000-00.00.01.015-00.00.00.000-00.00.00.966,seedance2.0,1,0.871094
+seedance2.0/SaveTwitter.Net_i-3xCKiwaR4KOWF3_(720p)-00.00.00.000-00.00.03.017,seedance2.0,1,0.002593
+seedance2.0/SaveTwitter.Net_di4gd6S_eRdcjP8y_(1280p),seedance2.0,1,0.000391
+seedance2.0/549335774-1ab84150-de21-4d8b-bf26-340676b4f066-00.00.06.367-00.00.13.517-seg4,seedance2.0,1,0.960721
+seedance2.0/SaveTwitter.Net__3PAzRilzECEi1js_(1280p)-00.00.00.000-00.00.02.784-seg1,seedance2.0,1,0.002434
+seedance2.0/SaveTwitter.Net_UADORU3uZM3LD6yV_(1280p)-00.00.06.017-00.00.09.017-seg3,seedance2.0,1,0.934956
+seedance2.0/SaveTwitter.Net_VVJzPst8bWKgL63t_(864p)-00.00.06.000-00.00.07.612-seg3,seedance2.0,1,0.000186
+seedance2.0/SaveTwitter.Net__Mnh6f75upKBh2qu_(1280p)-00.00.00.000-00.00.03.000,seedance2.0,1,0.990532
+seedance2.0/SaveTwitter.Net_-shY7zvhlNxFcZR9_(864p)-00.00.00.000-00.00.02.445-seg1,seedance2.0,1,0.031411
+seedance2.0/SaveTwitter.Net__3PAzRilzECEi1js_(1280p)-00.00.12.017-00.00.13.158-seg5,seedance2.0,1,0.974711
+seedance2.0/SaveTwitter.Net_VVJzPst8bWKgL63t_(864p)-00.00.00.000-00.00.03.000-seg1,seedance2.0,1,0.003792
+seedance2.0/SaveTwitter.Net_IYbQBbh4YLe6AL7K_(864p)-00.00.09.033-00.00.12.033-seg4-00.00.00.000-00.00.00.497,seedance2.0,1,0.823423
+seedance2.0/SaveTwitter.Net_xd-JiJlfkh79JMKJ_(1280p)-00.00.00.000-00.00.03.000-seg1,seedance2.0,1,0.002747
+seedance2.0/SaveTwitter.Net_-shY7zvhlNxFcZR9_(864p)-00.00.09.017-00.00.12.017-seg4,seedance2.0,1,0.956520
+seedance2.0/SaveTwitter.Net_-Gd750IHZwrH_WS9_(1280p)-00.00.12.000-00.00.15.000-seg3,seedance2.0,1,0.975545
+seedance2.0/549335438-74c700e7-9371-4c1c-becf-ca3f9aadb357-00.00.12.500-00.00.15.116-seg3,seedance2.0,1,0.926143
+seedance2.0/SaveTwitter.Net_5PlsRsxOb4_oBEyu_(720p)-00.00.06.000-00.00.09.000-seg3,seedance2.0,1,0.979740
+seedance2.0/SaveTwitter.Net_dzFZKUzRVSvwY6Rc_(720p)-00.00.00.000-00.00.00.949-seg1-00.00.00.000-00.00.00.801,seedance2.0,1,0.000059
+seedance2.0/SaveTwitter.Net_dzFZKUzRVSvwY6Rc_(720p)-00.00.06.017-00.00.07.294-seg3,seedance2.0,1,0.232101
+seedance2.0/549335816-76ffff91-3b2b-47c4-953c-f9ff75834fe7-00.00.00.000-00.00.06.200-seg1-00.00.00.000-00.00.05.143,seedance2.0,1,0.000720
+seedance2.0/549335774-1ab84150-de21-4d8b-bf26-340676b4f066-00.00.02.733-00.00.06.367-seg3-00.00.00.000-00.00.02.962,seedance2.0,1,0.004503
+seedance2.0/SaveTwitter.Net_UADORU3uZM3LD6yV_(1280p)-00.00.12.017-00.00.15.017-seg5,seedance2.0,1,0.988141
+seedance2.0_new/13_1,seedance2.0_new,1,0.777930
+seedance2.0_new/6_2,seedance2.0_new,1,0.961583
+seedance2.0_new/6_1,seedance2.0_new,1,0.975549
+seedance2.0_new/15_1,seedance2.0_new,1,0.921339
+seedance2.0_new/1,seedance2.0_new,1,0.989682
+seedance2.0_new/25_2,seedance2.0_new,1,0.995855
+seedance2.0_new/23_2,seedance2.0_new,1,0.980056
+seedance2.0_new/4_2,seedance2.0_new,1,0.992599
+seedance2.0_new/12_3,seedance2.0_new,1,0.976580
+seedance2.0_new/12_1,seedance2.0_new,1,0.776578
+seedance2.0_new/4_1,seedance2.0_new,1,0.959887
+seedance2.0_new/17_2,seedance2.0_new,1,0.979853
+seedance2.0_new/13_2,seedance2.0_new,1,0.980235
+seedance2.0_new/11_2,seedance2.0_new,1,0.227065
+seedance2.0_new/15_2,seedance2.0_new,1,0.976990
+seedance2.0_new/2_2,seedance2.0_new,1,0.991149
+seedance2.0_new/16_1,seedance2.0_new,1,0.994478
+seedance2.0_new/21_1,seedance2.0_new,1,0.985023
+seedance2.0_new/16_2,seedance2.0_new,1,0.990171
+seedance2.0_new/19_2,seedance2.0_new,1,0.973182
+seedance2.0_new/18_2,seedance2.0_new,1,0.989585
+seedance2.0_new/17_1,seedance2.0_new,1,0.989056
+seedance2.0_new/24_2,seedance2.0_new,1,0.883261
+seedance2.0_new/7_1,seedance2.0_new,1,0.982092
+seedance2.0_new/25_1,seedance2.0_new,1,0.990213
+seedance2.0_new/20_2,seedance2.0_new,1,0.975158
+seedance2.0_new/9_2,seedance2.0_new,1,0.973694
+seedance2.0_new/8_1,seedance2.0_new,1,0.990691
+seedance2.0_new/11_1,seedance2.0_new,1,0.991271
+seedance2.0_new/22_2,seedance2.0_new,1,0.965319
+seedance2.0_new/10_1,seedance2.0_new,1,0.927905
+seedance2.0_new/21_2,seedance2.0_new,1,0.981134
+seedance2.0_new/20_1,seedance2.0_new,1,0.989124
+seedance2.0_new/2_1,seedance2.0_new,1,0.937472
+kling3.0/WY4_cOenaDbu1K0iXBWRx_output--1--1,kling3.0,1,0.985016
+kling3.0/kling_20260308_Lip_Sync__1995_0_2-00.00.00.000-00.00.02.878-seg01,kling3.0,1,0.978571
+kling3.0/kling_20260222_Image_to_Video_emotional__4186_0,kling3.0,1,0.990297
+kling3.0/kling_20260308_Lip_Sync__1995_0_2-00.00.32.616-00.00.35.494-seg30,kling3.0,1,0.977669
+kling3.0/Iceskating Performance At The Olympics Athlete In Action AI Vide-00.00.13.916-00.00.15.190-seg2,kling3.0,1,0.008877
+kling3.0/kling_20260217__shot_1_3s__5717_0-00.00.00.000-00.00.02.815,kling3.0,1,0.983106
+kling3.0/Iceskating Performance At The Olympics Athlete In Action AI Vide-00.00.00.166-00.00.04.636-seg1,kling3.0,1,0.989009
+kling3.0/kling_20260312__Cinematic__216_0,kling3.0,1,0.991541
+kling3.0/0305-00.00.00.000-00.00.05.000,kling3.0,1,0.979204
+kling3.0/Schoolyard Confrontation Troubled Teen Meets Calm Hero Truthseek-00.00.00.166-00.00.02.039,kling3.0,1,0.989152
+kling3.0/kling_20260307_Motion_Control_A_strong_y_790_0_2,kling3.0,1,0.964730
+kling3.0/20260315_070529218-00.00.06.000-00.00.08.000-seg4-00.00.00.000-00.00.01.471,kling3.0,1,0.969019
+kling3.0/Sg4kM7jzmXC9kEAmel9t2_output-2,kling3.0,1,0.983797
+kling3.0/Extreme Mountain Bike Descent Narrow Sandstone Canyon Chute Pov,kling3.0,1,0.992001
+kling3.0/kling_20260306_VIDEO_shot_1_4s__999_0-00.00.00.000-00.00.03.454,kling3.0,1,0.973144
+kling3.0/Confident Western European Man Scanning Qr Code In Business Clas-00.00.13.916-00.00.15.190-seg2_1,kling3.0,1,0.022011
+kling3.0/FzZN7lkxnlWQ3kZLxOXSY_output,kling3.0,1,0.992535
+kling3.0/Professional Dancer Performing Shuffle Dance And Cutting Shapes-00.00.00.166-00.00.01.204,kling3.0,1,0.991570
+kling3.0/Ultra Realistic Cinematic Night Drive Rainy Forest Road Neon Tai,kling3.0,1,0.953412
+kling3.0/1-10,kling3.0,1,0.959007
+kling3.0/Woman In White Outfit Walking In Subway Station AI Shorts Video-00.00.00.000-00.00.03.398,kling3.0,1,0.973538
+kling3.0/6paEvI_h8LUGpyeckeEh3_output-1,kling3.0,1,0.974479
+kling3.0/Kling AI Next-Gen AI Video AI Image Generator-00.00.00.166-00.00.02.137,kling3.0,1,0.973827
+kling3.0/20260314_131457573,kling3.0,1,0.981322
+kling3.0/6174187972272027076-00.00.04.000-00.00.07.538-seg3,kling3.0,1,0.948129
+kling3.0/20260309_232423957,kling3.0,1,0.988377
+kling3.0/1-00.00.00.162-00.00.01.343,kling3.0,1,0.755938
+kling3.0/Fpv Drone Chase Of Sandboarder Speeding Down Massive Desert Dune,kling3.0,1,0.990589
+kling3.0/Drone Perspective Tracking Snowboarder Carving Powder Massive Ju,kling3.0,1,0.991622
+kling3.0/kling-3-0_Narrow_Bangk..._2026-03-11T17_22_47,kling3.0,1,0.989928
+kling3.0/2354,kling3.0,1,0.964579
+kling3.0/6174187972272027076-00.00.00.000-00.00.03.507-seg1,kling3.0,1,0.991749
+kling3.0/kling_20260308_Lip_Sync__1995_0_2-00.00.23.023-00.00.24.942-seg21,kling3.0,1,0.991684
+kling3.0/1800 Trains Racing On Parallel Tracks In Countryside AI Video-00.00.00.166-00.00.01.227_1,kling3.0,1,0.963665
+kling3.0/20260315_070529218-00.00.00.000-00.00.02.000-seg1-00.00.00.000-00.00.01.685,kling3.0,1,0.958828
+kling3.0/XyVKmuiXpGsoQlNsmuVaD_output-2-00.00.00.000-00.00.04.018,kling3.0,1,0.986292
+kling3.0/kling_20260312_VIDEO____________36_0-00.00.00.000-00.00.02.202,kling3.0,1,0.984515
+kling3.0/kling_20260308_Lip_Sync__1995_0_2-00.00.03.837-00.00.06.715-seg03,kling3.0,1,0.958920
+kling3.0/Confident Western European Man Scanning Qr Code In Business Clas-00.00.00.166-00.00.01.795-seg1_1,kling3.0,1,0.993229
+kling3.0/20260315_070529218-00.00.04.000-00.00.04.994-seg3-00.00.00.000-00.00.00.928,kling3.0,1,0.992744
+kling3.0/Kling AI Next-Gen AI Video AI Image Generator-00.00.00.000-00.00.04.163,kling3.0,1,0.962623
+kling3.0/Snowboarder Red Suit Dramatic Jump Arctic Ice Cliff Fpv Drone Su,kling3.0,1,0.979828
+kling3.0/Perfect Squat Depth Controlled Bench Press Strong Form Spotter E-00.00.00.000-00.00.01.708,kling3.0,1,0.986374
+kling3.0/2,kling3.0,1,0.982846
+kling3.0/kling_20260309_VIDEO_A_beautifu_2793_0,kling3.0,1,0.995254
+kling3.0/vbhJtqCq7N9ZHM_IQFSAg_output--1-,kling3.0,1,0.984869
+Runway_ZHIYUAN/Gen-4_5 - A white sports car parked under sunlight beside a tall office building, clean reflections,,Runway_ZHIYUAN,1,0.977046
+Runway_ZHIYUAN/Gen-4_5 - A green tractor pulling equipment forward on a country road, steady follow shot, rural lan,Runway_ZHIYUAN,1,0.977404
+Runway_ZHIYUAN/Gen-4_5 - A tiny bird with blue feathers flapping its wings beside a river, slight slow motion feel,.gen-4_5 - a tiny bird with blue feathers flapping its wings beside a river, slight slow motion feel,,Runway_ZHIYUAN,1,0.988423
+Runway_ZHIYUAN/Gen-4_5 - A yellow school bus moving through a neighborhood on a busy urban street, side tracking sh,Runway_ZHIYUAN,1,0.977015
+Runway_ZHIYUAN/Gen-4_5 - A striped orange tiger moving with slow steps on a dirt path, steady eye-level view, muted.gen-4_5 - a striped orange tiger moving with slow steps on a dirt path, steady eye-level view, muted,Runway_ZHIYUAN,1,0.980202
+Runway_ZHIYUAN/Gen-4_5 - A baby elephant splashing water near a lake edge, handheld camera, sunny weather, playful.gen-4_5 - a baby elephant splashing water near a lake edge, handheld camera, sunny weather, playful,Runway_ZHIYUAN,1,0.970634
+Runway_ZHIYUAN/Gen-4_5 - A chocolate cake with strawberries placed on a dining table by a window, daylight falling.gen-4_5 - a chocolate cake with strawberries placed on a dining table by a window, daylight falling,Runway_ZHIYUAN,1,0.981895
+Runway_ZHIYUAN/Gen-4_5 - A rusty old truck moving through the countryside beside a wooden fence, wide shot, natural,Runway_ZHIYUAN,1,0.983479
+Runway_ZHIYUAN/Gen-4_5 - A brown dog jumping playfully on a sandy beach, handheld camera, warm sunset light, natura,Runway_ZHIYUAN,1,0.993548
+Runway_ZHIYUAN/Gen-4_5 - A fresh green bamboo plant standing in a quiet garden, soft daylight, still and peaceful s.gen-4_5 - a fresh green bamboo plant standing in a quiet garden, soft daylight, still and peaceful s,Runway_ZHIYUAN,1,0.987268
+Runway_ZHIYUAN/Gen-4_5 - An old man with gray hair walking with slow steps in a quiet neighborhood, eye-level camer,Runway_ZHIYUAN,1,0.975147
+Runway_ZHIYUAN/Gen-4_5 - A graceful deer lowering its head on a green lawn near the woods, steady frame, peaceful o.gen-4_5 - a graceful deer lowering its head on a green lawn near the woods, steady frame, peaceful o,Runway_ZHIYUAN,1,0.973375
+Runway_ZHIYUAN/Gen-4_5 - A smiling little girl waving her hands in a flower garden, warm sunlight, medium shot, col,Runway_ZHIYUAN,1,0.967100
+Runway_ZHIYUAN/Gen-4_5 - A young dancer in a red skirt raising her arms on a rooftop at sunset, wide shot, city sky,Runway_ZHIYUAN,1,0.985749
+Runway_ZHIYUAN/Gen-4_5 - A ceramic coffee cup reflecting warm light on a round glass table, close-up, cozy interior.gen-4_5 - a ceramic coffee cup reflecting warm light on a round glass table, close-up, cozy interior,Runway_ZHIYUAN,1,0.979407
+Runway_ZHIYUAN/Gen-4_5 - A wooden boat rocking gently with the waves at sunset by the sea, warm golden light, stead,Runway_ZHIYUAN,1,0.981648
+Runway_ZHIYUAN/Gen-4_5 - A silver train passing by quickly beside a river, fast panning shot, afternoon light, stro,Runway_ZHIYUAN,1,0.988907
+Runway_ZHIYUAN/Gen-4_5 - A small airplane moving above the clouds, aerial perspective, soft sunlight, stable long s,Runway_ZHIYUAN,1,0.982524
+Runway_ZHIYUAN/Gen-4_5 - A middle-aged chef in a white uniform placing food on a plate in a small cafe, soft interi,Runway_ZHIYUAN,1,0.975934
+Runway_ZHIYUAN/Gen-4_5 - A black horse moving its head gently on a country road edge, golden hour light, calm outdo.gen-4_5 - a black horse moving its head gently on a country road edge, golden hour light, calm outdo,Runway_ZHIYUAN,1,0.978131
+Runway_ZHIYUAN/Gen-4_5 - A silver laptop opening on a table in a library, overhead descending shot, quiet study atm.gen-4_5 - a silver laptop opening on a table in a library, overhead descending shot, quiet study atm,Runway_ZHIYUAN,1,0.981702
+Runway_ZHIYUAN/Gen-4_5 - An elderly woman wearing glasses sitting by the window in a cozy bedroom, morning light, s,Runway_ZHIYUAN,1,0.992412
+Runway_ZHIYUAN/Gen-4_5 - A tall businessman in a black suit standing near a building in a crowded square, slight ca,Runway_ZHIYUAN,1,0.979596
+Runway_ZHIYUAN/Gen-4_5 - A flowing waterfall shining under sunlight beside a river, slow push-in, sparkling highlig.gen-4_5 - a flowing waterfall shining under sunlight beside a river, slow push-in, sparkling highlig,Runway_ZHIYUAN,1,0.979179
+Runway_ZHIYUAN/Gen-4_5 - A calm blue lake remaining still at sunset, warm golden reflections, wide cinematic landsc.gen-4_5 - a calm blue lake remaining still at sunset, warm golden reflections, wide cinematic landsc,Runway_ZHIYUAN,1,0.974102
+Runway_ZHIYUAN/Gen-4_5 - A fluffy white cat sitting on the floor in a cozy bedroom, still frame, natural daylight,,Runway_ZHIYUAN,1,0.958317
+Runway_ZHIYUAN/Gen-4_5 - A red car stopping by the roadside in a quiet neighborhood, steady medium-wide shot, trees,Runway_ZHIYUAN,1,0.988957
+Runway_ZHIYUAN/Gen-4_5 - A wooden chair placed beside a table on a wooden floor, side view, natural daylight, quiet.gen-4_5 - a wooden chair placed beside a table on a wooden floor, side view, natural daylight, quiet,Runway_ZHIYUAN,1,0.974444
+Runway_ZHIYUAN/Gen-4_5 - A small boy with curly hair looking around curiously in a dense forest, soft daylight, slo.gen-4_5 - a small boy with curly hair looking around curiously in a dense forest, soft daylight, slo,Runway_ZHIYUAN,1,0.979806
+Runway_ZHIYUAN/Gen-4_5 - A red apple shining under the light on a wooden table, close-up, warm indoor illumination,.gen-4_5 - a red apple shining under the light on a wooden table, close-up, warm indoor illumination,,Runway_ZHIYUAN,1,0.967705
+Runway_ZHIYUAN/Gen-4_5 - A black motorcycle stopping at a corner in a narrow alley, fixed street-level view, muted,Runway_ZHIYUAN,1,0.977762
+Runway_ZHIYUAN/Gen-4_5 - A small rabbit looking around carefully in a flower garden, shallow depth of field, bright,Runway_ZHIYUAN,1,0.959366
+Runway_ZHIYUAN/Gen-4_5 - A vintage clock showing the passing time by a window, close shot, gentle sunlight, calm do.gen-4_5 - a vintage clock showing the passing time by a window, close shot, gentle sunlight, calm do,Runway_ZHIYUAN,1,0.969368
+Runway_ZHIYUAN/Gen-4_5 - A curious panda looking around curiously near a wooden fence, wide shot, overcast light, q.gen-4_5 - a curious panda looking around curiously near a wooden fence, wide shot, overcast light, q,Runway_ZHIYUAN,1,0.985031
+Runway_ZHIYUAN/Gen-4_5 - One young man waving at the camera on a busy urban street, casual pace, eye-level view, ca,Runway_ZHIYUAN,1,0.984478
+Runway_ZHIYUAN/Gen-4_5 - A small toy robot turning its head on a desk in an office, medium close-up, clean backgrou.gen-4_5 - a small toy robot turning its head on a desk in an office, medium close-up, clean backgrou,Runway_ZHIYUAN,1,0.982121
+Runway_ZHIYUAN/Gen-4_5 - A young woman in a white dress standing quietly by a window, natural indoor light, still f,Runway_ZHIYUAN,1,0.985144
+Runway_ZHIYUAN/Gen-4_5 - One young man walking slowly in a city park, natural daylight, medium shot, with a gentle,Runway_ZHIYUAN,1,0.990585
+Runway_ZHIYUAN/Gen-4_5 - A cheerful student with a backpack looking around with a smile in a library, soft indoor l,Runway_ZHIYUAN,1,0.985852
+Runway_ZHIYUAN/Gen-4_5 - A golden retriever looking at the camera on a sandy beach, soft sunset light, medium close,Runway_ZHIYUAN,1,0.989805
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_red_car_drivin,PixVerse,1,0.983765
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_tiny_bird_with,PixVerse,1,0.983298
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_graceful_deer_,PixVerse,1,0.983839
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_smiling_little,PixVerse,1,0.966002
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_large_cactus_s,PixVerse,1,0.973455
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_small_rabbit_h,PixVerse,1,0.989627
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_chocolate_cake,PixVerse,1,0.991063
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_field_of_yello,PixVerse,1,0.990276
+PixVerse/PixVerse_V5.6_Image_Text_720P_One_young_man_wa,PixVerse,1,0.989954
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_young_dancer_i,PixVerse,1,0.988072
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_white_sports_c,PixVerse,1,0.991854
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_fluffy_white_c,PixVerse,1,0.988682
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_black_motorcyc,PixVerse,1,0.964622
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_cheerful_stude,PixVerse,1,0.987051
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_brown_dog_runn,PixVerse,1,0.968563
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_vintage_clock_,PixVerse,1,0.987477
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_baby_elephant_,PixVerse,1,0.973282
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_black_horse_ru,PixVerse,1,0.987330
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_tall_businessm,PixVerse,1,0.976977
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_small_toy_robo,PixVerse,1,0.990869
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_flowing_waterf,PixVerse,1,0.968602
+PixVerse/PixVerse_V5.6_Image_Text_720P_An_old_man_with_,PixVerse,1,0.958782
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_green_tractor_,PixVerse,1,0.981358
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_rusty_old_truc,PixVerse,1,0.987927
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_silver_train_m,PixVerse,1,0.989339
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_pink_flower_bl,PixVerse,1,0.974247
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_ceramic_coffee,PixVerse,1,0.983822
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_middleaged_che,PixVerse,1,0.971730
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_lotus_flower_o,PixVerse,1,0.984330
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_tall_green_tre,PixVerse,1,0.977826
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_young_woman_in,PixVerse,1,0.980629
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_bright_desk_la,PixVerse,1,0.994163
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_golden_retriev,PixVerse,1,0.984371
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_small_boy_with,PixVerse,1,0.988797
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_wooden_boat_fl,PixVerse,1,0.987268
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_striped_orange,PixVerse,1,0.991034
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_blooming_cherr,PixVerse,1,0.984318
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_yellow_school_,PixVerse,1,0.983014
+PixVerse/PixVerse_V5.6_Image_Text_720P_A_tiny_bird_with_2,PixVerse,1,0.972537
+hailuo/asset-499630646496337923,hailuo,1,0.983686
+hailuo/asset-499622175348649984,hailuo,1,0.983494
+hailuo/asset-499630326835822593,hailuo,1,0.896249
+hailuo/asset-499630310532599817,hailuo,1,0.908892
+hailuo/asset-499622102514511878,hailuo,1,0.985980
+hailuo/asset-499630344221270023,hailuo,1,0.991624
+hailuo/asset-499622140657549320,hailuo,1,0.992355
+hailuo/asset-499625408695660546,hailuo,1,0.987025
+hailuo/asset-499629158206308357,hailuo,1,0.991375
+hailuo/asset-499627983918600196,hailuo,1,0.993182
+hailuo/asset-499622221800587265,hailuo,1,0.680358
+hailuo/asset-499630418888208391,hailuo,1,0.978730
+hailuo/asset-499622200585736197,hailuo,1,0.988840
+hailuo/asset-499628063455211529,hailuo,1,0.979973
+hailuo/asset-499630364421038080,hailuo,1,0.974978
+hailuo/asset-499626501638959112,hailuo,1,0.233855
+hailuo/asset-499630379767963656,hailuo,1,0.982270
+hailuo/asset-499622074211368968,hailuo,1,0.974418
+hailuo/asset-499627913768898565,hailuo,1,0.970307
+hailuo/asset-499625343159656450,hailuo,1,0.968824
+hailuo/asset-499625209067765760,hailuo,1,0.985406
+hailuo/asset-499625371555086339,hailuo,1,0.976227
+hailuo/asset-499625192634421254,hailuo,1,0.967430
+hailuo/asset-499625300511989760,hailuo,1,0.974853
+hailuo/asset-499622723669958661,hailuo,1,0.985847
+hailuo/asset-499629132956553225,hailuo,1,0.980285
+hailuo/asset-499630397107240963,hailuo,1,0.964992
+hailuo/asset-499631854522982401,hailuo,1,0.933040
+hailuo/asset-499625326235652101,hailuo,1,0.936550
+hailuo/asset-499628023521185795,hailuo,1,0.978233
+hailuo/asset-499622027952369664,hailuo,1,0.962118
+hailuo/asset-499631802517811203,hailuo,1,0.990881
+hailuo/asset-499622406962311174,hailuo,1,0.978134
+hailuo/asset-499627897658540039,hailuo,1,0.945911
+hailuo/asset-499627939756810246,hailuo,1,0.983842
+Firefly_Luma/Firefly_Luma_A tall businessman in a black su 1686314117 V8E,Firefly_Luma,1,0.991677
+Firefly_Luma/Firefly_Luma_One young man walking slowly by  882267703 YWG,Firefly_Luma,1,0.983373
+Firefly_Luma/Firefly_Luma_A young woman in a white dress w 2145671947 KnI,Firefly_Luma,1,0.991884
+Firefly_Luma/Firefly_Luma_A red car driving down a street  488743144 goV,Firefly_Luma,1,0.978912
+Firefly_Luma/Firefly_Luma_An old man with gray hair walkin 529707222 gHJ,Firefly_Luma,1,0.970415
+Firefly_Luma/Firefly_Luma_A cheerful student with a backpa 1066921939 iyZ,Firefly_Luma,1,0.990752
+Firefly_Luma/Firefly_Luma_A yellow school bus stopping nea 546511757 lWH,Firefly_Luma,1,0.987531
+Firefly_Luma/Firefly_Luma_A young dancer in a red skirt da 1097796876 duv,Firefly_Luma,1,0.985316
+Firefly_Luma/Firefly_Luma_A middle-aged chef in a white un 1747866131 a62,Firefly_Luma,1,0.976365
+Firefly_Luma/Firefly_Luma_An elderly woman wearing glasses 900419977 dgI,Firefly_Luma,1,0.993137
+AI_artists/35,AI_artists,1,0.975966
+AI_artists/95,AI_artists,1,0.597276
+AI_artists/18,AI_artists,1,0.976711
+AI_artists/81,AI_artists,1,0.898601
+AI_artists/68,AI_artists,1,0.977858
+AI_artists/48,AI_artists,1,0.997130
+AI_artists/93,AI_artists,1,0.000728
+AI_artists/112,AI_artists,1,0.797288
+AI_artists/40,AI_artists,1,0.928113
+AI_artists/11,AI_artists,1,0.948115
+AI_artists/53,AI_artists,1,0.990148
+AI_artists/42,AI_artists,1,0.922839
+AI_artists/1,AI_artists,1,0.959621
+AI_artists/79,AI_artists,1,0.954079
+AI_artists/76,AI_artists,1,0.979813
+AI_artists/101,AI_artists,1,0.989883
+AI_artists/113,AI_artists,1,0.971770
+AI_artists/104,AI_artists,1,0.003567
+AI_artists/64,AI_artists,1,0.970841
+AI_artists/94,AI_artists,1,0.959172
+AI_artists/20,AI_artists,1,0.986775
+AI_artists/37,AI_artists,1,0.934894
+AI_artists/28,AI_artists,1,0.979373
+AI_artists/62,AI_artists,1,0.956621
+AI_artists/96,AI_artists,1,0.966178
+AI_artists/30,AI_artists,1,0.543531
+AI_artists/39,AI_artists,1,0.953135
+AI_artists/15,AI_artists,1,0.982926
+AI_artists/14,AI_artists,1,0.719750
+AI_artists/85,AI_artists,1,0.965945
+AI_artists/102,AI_artists,1,0.989472
+AI_artists/109,AI_artists,1,0.000013
+AI_artists/55,AI_artists,1,0.971510
+AI_artists/27,AI_artists,1,0.550355
+AI_artists/77,AI_artists,1,0.080487
+AI_artists/49,AI_artists,1,0.967546
+AI_artists/107,AI_artists,1,0.000021
+AI_artists/63,AI_artists,1,0.482929
+AI_artists/31,AI_artists,1,0.986404
+AI_artists/10,AI_artists,1,0.991449
+AI_artists/108,AI_artists,1,0.511857
+AI_artists/118,AI_artists,1,0.994946
+AI_artists/54,AI_artists,1,0.977920
+AI_artists/78,AI_artists,1,0.977043
+AI_artists/50,AI_artists,1,0.987535
+AI_artists/5,AI_artists,1,0.872812
+AI_artists/12,AI_artists,1,0.983144
+AI_artists/88,AI_artists,1,0.979187
+AI_artists/16,AI_artists,1,0.995512
+AI_artists/83,AI_artists,1,0.990409
+AI_artists/58,AI_artists,1,0.914511
+AI_artists/33,AI_artists,1,0.992012
+AI_artists/38,AI_artists,1,0.944537
+AI_artists/7,AI_artists,1,0.844295
+AI_artists/115,AI_artists,1,0.970899
+AI_artists/51,AI_artists,1,0.964136
+AI_artists/3,AI_artists,1,0.065480
+AI_artists/65,AI_artists,1,0.000605
+AI_artists/70,AI_artists,1,0.988680
+AI_artists/92,AI_artists,1,0.585332
+AI_artists/17,AI_artists,1,0.991925
+AI_artists/74,AI_artists,1,0.969248
+AI_artists/82,AI_artists,1,0.985009
+AI_artists/34,AI_artists,1,0.990447
+AI_artists/41,AI_artists,1,0.932728
+AI_artists/29,AI_artists,1,0.962638
+AI_artists/90,AI_artists,1,0.124562
+AI_artists/86,AI_artists,1,0.990459
+AI_artists/57,AI_artists,1,0.996034
+AI_artists/52,AI_artists,1,0.980453
+AI_artists/36,AI_artists,1,0.988497
+AI_artists/23,AI_artists,1,0.984064
+AI_artists/45,AI_artists,1,0.990071
+AI_artists/89,AI_artists,1,0.918632
+AI_artists/100,AI_artists,1,0.982624
+AI_artists/117,AI_artists,1,0.971457
+AI_artists/4,AI_artists,1,0.927993
+AI_artists/98,AI_artists,1,0.985635
+AI_artists/116,AI_artists,1,0.000165
+AI_artists/114,AI_artists,1,0.951557
+AI_artists/24,AI_artists,1,0.985602
+AI_artists/44,AI_artists,1,0.957329
+AI_artists/26,AI_artists,1,0.970719
+AI_artists/6,AI_artists,1,0.720230
+AI_artists/8,AI_artists,1,0.774988
+AI_artists/110,AI_artists,1,0.005371
+AI_artists/75,AI_artists,1,0.851696
+AI_artists/119,AI_artists,1,0.845574
+AI_artists/105,AI_artists,1,0.987485
+AI_artists/47,AI_artists,1,0.984783
+AI_artists/73,AI_artists,1,0.702247
+AI_artists/72,AI_artists,1,0.969626
+AI_artists/59,AI_artists,1,0.002536
+AI_artists/80,AI_artists,1,0.006906
+AI_artists/21,AI_artists,1,0.988484
+AI_artists/60,AI_artists,1,0.954955
+AI_artists/66,AI_artists,1,0.981545
+AI_artists/120,AI_artists,1,0.992358
+AI_artists/32,AI_artists,1,0.634393
+AI_artists/22,AI_artists,1,0.980553
+AI_artists/9,AI_artists,1,0.924844
+AI_artists/103,AI_artists,1,0.990913
+AI_artists/46,AI_artists,1,0.003376
+AI_artists/91,AI_artists,1,0.000072
+AI_artists/25,AI_artists,1,0.981017
+AI_artists/56,AI_artists,1,0.745824
+AI_artists/71,AI_artists,1,0.970060
+AI_artists/19,AI_artists,1,0.987791
+AI_artists/97,AI_artists,1,0.722145
+AI_artists/111,AI_artists,1,0.000679
+AI_artists/106,AI_artists,1,0.000380
+AI_artists/43,AI_artists,1,0.960913
+AI_artists/67,AI_artists,1,0.973718
+AI_artists/13,AI_artists,1,0.011659
+AI_artists/2,AI_artists,1,0.980075
+AI_artists/99,AI_artists,1,0.804094
+AI_artists/84,AI_artists,1,0.974982
+AI_artists/69,AI_artists,1,0.920816
+AI_artists/87,AI_artists,1,0.775998
+AI_artists/61,AI_artists,1,0.008280

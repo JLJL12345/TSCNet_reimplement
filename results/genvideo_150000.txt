@@ -1,0 +1,16 @@
+checkpoint: checkpoints/tscnet_150000.pth
+protocol: genvideo (per subset: first n fake + first n real, n = min(#fake, #real, 1000), frames >= 8)
+
+Sora             n=  56+  56  ACC 1.0000  AP 1.0000  AUROC 1.0000  FPR 0.0000
+MorphStudio      n= 700+ 700  ACC 0.9957  AP 0.9999  AUROC 0.9999  FPR 0.0000
+Gen2             n=1000+1000  ACC 0.9910  AP 0.9999  AUROC 0.9999  FPR 0.0000
+HotShot          n= 700+ 700  ACC 0.9943  AP 0.9999  AUROC 0.9999  FPR 0.0000
+Lavie            n=1000+1000  ACC 0.9690  AP 0.9995  AUROC 0.9994  FPR 0.0000
+Show_1           n= 700+ 700  ACC 0.9843  AP 0.9997  AUROC 0.9997  FPR 0.0000
+MoonValley       n= 626+ 626  ACC 0.9952  AP 1.0000  AUROC 1.0000  FPR 0.0000
+Crafter          n=1000+1000  ACC 0.9930  AP 0.9999  AUROC 0.9999  FPR 0.0000
+ModelScope       n= 700+ 700  ACC 0.9557  AP 0.9984  AUROC 0.9983  FPR 0.0000
+WildScrape       n= 896+ 896  ACC 0.8594  AP 0.9811  AUROC 0.9775  FPR 0.0000
+
+Mean (10 subsets)  ACC 0.9738  AP 0.9978  AUROC 0.9974
+elapsed 124.5s

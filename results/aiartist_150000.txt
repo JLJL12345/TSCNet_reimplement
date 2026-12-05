@@ -1,0 +1,14 @@
+checkpoint: checkpoints/tscnet_150000.pth
+protocol: aiartist (per subset: first n fake + first n real, n = min(#fake, #real, 1000), frames >= 8)
+
+seedance2.0      n=  54+  54  ACC 0.5185  AP 0.9578  AUROC 0.9599  FPR 0.0000
+seedance2.0_new  n=  34+  34  ACC 0.9706  AP 0.9992  AUROC 0.9991  FPR 0.0000
+kling3.0         n=  46+  46  ACC 0.9565  AP 0.9982  AUROC 0.9981  FPR 0.0000
+Runway_ZHIYUAN   n=  40+  40  ACC 1.0000  AP 1.0000  AUROC 1.0000  FPR 0.0000
+PixVerse         n=  39+  39  ACC 1.0000  AP 1.0000  AUROC 1.0000  FPR 0.0000
+hailuo           n=  35+  35  ACC 0.9714  AP 0.9992  AUROC 0.9992  FPR 0.0000
+Firefly_Luma     n=  10+  10  ACC 1.0000  AP 1.0000  AUROC 1.0000  FPR 0.0000
+AI_artists       n= 120+ 120  ACC 0.8417  AP 0.9853  AUROC 0.9824  FPR 0.0000
+
+Mean (8 subsets)  ACC 0.9073  AP 0.9925  AUROC 0.9923
+elapsed 104.6s
