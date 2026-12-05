@@ -159,6 +159,9 @@ python tools/complexity.py --gpu 0
   year      = {2026}
 }
 ```
+## Acknowledgement
+
+This code was reimplemented with the help of [Claude](https://claude.ai) (Anthropic).
 
 ## License
 
